@@ -1,7 +1,7 @@
 # -*- mode: python ; coding: utf-8 -*-
 """
 PyInstaller 打包配置文件
-用于将单词记录本打包成 Windows 可执行文件
+用于将拾词匣子 (VocabCasket) 打包成 Windows 可执行文件
 """
 
 block_cipher = None
@@ -39,7 +39,7 @@ exe = EXE(
     a.zipfiles,
     a.datas,
     [],
-    name='单词记录本',
+    name='拾词匣子',
     debug=False,
     bootloader_ignore_signals=False,
     strip=False,

@@ -69,7 +69,7 @@ class MainWindow(QMainWindow):
     
     def _init_ui(self):
         """初始化用户界面"""
-        self.setWindowTitle("单词记录本")
+        self.setWindowTitle("拾词匣子")
         self.setMinimumSize(600, 400)
         self.resize(
             self.config.get('window_width', 800),
