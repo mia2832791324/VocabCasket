@@ -137,3 +137,6 @@ cython_debug/
 # OS Specific
 .DS_Store
 Thumbs.db
+
+# opencode sessions
+opencode_sessions/
