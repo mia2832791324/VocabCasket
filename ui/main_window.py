@@ -22,7 +22,8 @@ from PyQt5.QtWidgets import (
     QMainWindow, QWidget, QVBoxLayout, QHBoxLayout, QGridLayout,
     QLineEdit, QPushButton, QTableWidget, QTableWidgetItem,
     QLabel, QMessageBox, QHeaderView, QFrame, QStatusBar,
-    QComboBox, QMenu, QMenuBar, QAction, QShortcut, QToolBar
+    QComboBox, QMenu, QMenuBar, QAction, QShortcut, QToolBar,
+    QStyle
 )
 from PyQt5.QtCore import Qt, QThread, pyqtSignal, QSize
 from PyQt5.QtGui import QFont, QColor, QKeySequence, QIcon
@@ -350,16 +351,20 @@ class MainWindow(QMainWindow):
             btn_layout.setContentsMargins(4, 2, 4, 2)
             btn_layout.setSpacing(4)
             
-            speak_btn = QPushButton("播")
+            # 播放按钮 - 使用内置播放图标
+            speak_btn = QPushButton()
             speak_btn.setObjectName("speakBtn")
-            speak_btn.setFixedSize(28, 24)
+            speak_btn.setIcon(self.style().standardIcon(QStyle.SP_MediaPlay))
+            speak_btn.setFixedSize(32, 26)
             speak_btn.setToolTip("播放发音")
             speak_btn.clicked.connect(lambda checked, w=word: self._speak_word(w))
             btn_layout.addWidget(speak_btn)
             
-            delete_btn = QPushButton("删")
+            # 删除按钮 - 使用内置关闭/删除图标
+            delete_btn = QPushButton()
             delete_btn.setObjectName("deleteBtn")
-            delete_btn.setFixedSize(28, 24)
+            delete_btn.setIcon(self.style().standardIcon(QStyle.SP_DialogCloseButton))
+            delete_btn.setFixedSize(32, 26)
             delete_btn.setToolTip("删除单词")
             delete_btn.clicked.connect(lambda checked, wid=word_id: self._on_delete_word(wid))
             btn_layout.addWidget(delete_btn)
