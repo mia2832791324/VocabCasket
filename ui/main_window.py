@@ -348,14 +348,15 @@ class MainWindow(QMainWindow):
             # 操作按钮
             btn_widget = QWidget()
             btn_layout = QHBoxLayout(btn_widget)
-            btn_layout.setContentsMargins(4, 2, 4, 2)
-            btn_layout.setSpacing(4)
+            btn_layout.setContentsMargins(2, 0, 2, 0)
+            btn_layout.setSpacing(2)
             
             # 播放按钮 - 使用内置播放图标
             speak_btn = QPushButton()
             speak_btn.setObjectName("speakBtn")
             speak_btn.setIcon(self.style().standardIcon(QStyle.SP_MediaPlay))
-            speak_btn.setFixedSize(32, 26)
+            speak_btn.setFixedSize(22, 20)
+            speak_btn.setIconSize(QSize(14, 14))
             speak_btn.setToolTip("播放发音")
             speak_btn.clicked.connect(lambda checked, w=word: self._speak_word(w))
             btn_layout.addWidget(speak_btn)
@@ -364,7 +365,8 @@ class MainWindow(QMainWindow):
             delete_btn = QPushButton()
             delete_btn.setObjectName("deleteBtn")
             delete_btn.setIcon(self.style().standardIcon(QStyle.SP_DialogCloseButton))
-            delete_btn.setFixedSize(32, 26)
+            delete_btn.setFixedSize(22, 20)
+            delete_btn.setIconSize(QSize(14, 14))
             delete_btn.setToolTip("删除单词")
             delete_btn.clicked.connect(lambda checked, wid=word_id: self._on_delete_word(wid))
             btn_layout.addWidget(delete_btn)

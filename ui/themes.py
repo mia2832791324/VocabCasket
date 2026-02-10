@@ -109,18 +109,20 @@ class Themes:
         }
         QPushButton#deleteBtn {
             background-color: #d9534f;
-            padding: 4px;
-            min-width: 28px;
-            min-height: 24px;
+            padding: 0px;
+            min-width: 20px;
+            min-height: 18px;
+            border-radius: 0px;
         }
         QPushButton#deleteBtn:hover {
             background-color: #c9302c;
         }
         QPushButton#speakBtn {
             background-color: #5bc0de;
-            padding: 4px;
-            min-width: 28px;
-            min-height: 24px;
+            padding: 0px;
+            min-width: 20px;
+            min-height: 18px;
+            border-radius: 0px;
         }
         QPushButton#speakBtn:hover {
             background-color: #46b8da;
@@ -305,18 +307,20 @@ class Themes:
         }
         QPushButton#deleteBtn {
             background-color: #d13438;
-            padding: 4px;
-            min-width: 28px;
-            min-height: 24px;
+            padding: 0px;
+            min-width: 20px;
+            min-height: 18px;
+            border-radius: 0px;
         }
         QPushButton#deleteBtn:hover {
             background-color: #e81123;
         }
         QPushButton#speakBtn {
             background-color: #00b7c3;
-            padding: 4px;
-            min-width: 28px;
-            min-height: 24px;
+            padding: 0px;
+            min-width: 20px;
+            min-height: 18px;
+            border-radius: 0px;
         }
         QPushButton#speakBtn:hover {
             background-color: #00c9d6;
@@ -341,6 +345,9 @@ class Themes:
         }
         QTableWidget::item {
             padding: 6px;
+        }
+        QTableWidget::item:alternate {
+            background-color: #252526;
         }
         QTableWidget::item:selected {
             background-color: #094771;

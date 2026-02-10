@@ -25,7 +25,7 @@ def main():
     
     # 创建应用
     app = QApplication(sys.argv)
-    app.setApplicationName("单词记录本")
+    app.setApplicationName("拾词匣子")
     app.setApplicationVersion("1.0.0")
     
     # 设置默认字体
