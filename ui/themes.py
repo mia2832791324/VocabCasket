@@ -197,6 +197,11 @@ class Themes:
             border-radius: 8px;
             border: 1px solid #e0e0e0;
         }
+        QScrollArea {
+        background-color: #f5f5f5;
+        border: none;
+        }
+        
     """
     
     # 深色主题
@@ -404,6 +409,13 @@ class Themes:
             background-color: #252526;
             border-radius: 8px;
             border: 1px solid #3c3c3c;
+        }
+        QScrollArea {
+        background-color: #1e1e1e;
+        border: none;
+        }
+        QWidget#scrollContent {
+            background-color: #1e1e1e;
         }
     """
     

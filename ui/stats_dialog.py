@@ -127,6 +127,7 @@ class StatsDialog(QDialog):
         scroll.setFrameShape(QFrame.NoFrame)
         
         scroll_content = QWidget()
+        scroll_content.setObjectName("scrollContent")
         scroll_layout = QVBoxLayout(scroll_content)
         scroll_layout.setSpacing(15)
         
@@ -151,7 +152,7 @@ class StatsDialog(QDialog):
         # 趋势图
         trend_frame = QFrame()
         trend_frame.setObjectName("statsCard")
-        trend_frame.setStyleSheet("QFrame#statsCard { background: white; border-radius: 8px; padding: 10px; }")
+        # trend_frame.setStyleSheet("QFrame#statsCard { background: white; border-radius: 8px; padding: 10px; }")
         trend_layout = QVBoxLayout(trend_frame)
         
         trend_title = QLabel("最近7天学习趋势")
@@ -166,7 +167,7 @@ class StatsDialog(QDialog):
         # 分组统计
         group_frame = QFrame()
         group_frame.setObjectName("statsCard")
-        group_frame.setStyleSheet("QFrame#statsCard { background: white; border-radius: 8px; padding: 10px; }")
+        # group_frame.setStyleSheet("QFrame#statsCard { background: white; border-radius: 8px; padding: 10px; }")
         group_layout = QVBoxLayout(group_frame)
         
         group_title = QLabel("分组统计")
@@ -181,7 +182,7 @@ class StatsDialog(QDialog):
         # 最近添加
         recent_frame = QFrame()
         recent_frame.setObjectName("statsCard")
-        recent_frame.setStyleSheet("QFrame#statsCard { background: white; border-radius: 8px; padding: 10px; }")
+        # recent_frame.setStyleSheet("QFrame#statsCard { background: white; border-radius: 8px; padding: 10px; }")
         recent_layout = QVBoxLayout(recent_frame)
         
         recent_title = QLabel("最近添加")
